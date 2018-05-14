@@ -13,7 +13,7 @@
 ### Решение
 На сайте нас ждёт чат, в котором собеседником выступает робот. 
 
-![Внешний вид чата](/HackerDom/qctf-school-2018/blob/wiki-resources/task-screenshots/elite-speaking/chat.png)
+![Внешний вид чата](/HackerDom/qctf-school-2018/blob/master/task-screenshots/elite-speaking/chat.png)
 
 При первом взгляде на его сообщения можно заметить странность: кажется, что он пишет по-английски, но некоторые буквы зачем-то заменены другими символами. При этом текст не потерял читаемость, мы всё ещё понимаем, что пишет робот.
 
@@ -23,4 +23,4 @@
 
 Отправляем нужную команду роботу и получаем флаг в ответном сообщении.
 
-![Робот отправляет флаг](/HackerDom/qctf-school-2018/blob/wiki-resources/task-screenshots/elite-speaking/flag.png)
+![Робот отправляет флаг](/HackerDom/qctf-school-2018/blob/master/task-screenshots/elite-speaking/flag.png)
