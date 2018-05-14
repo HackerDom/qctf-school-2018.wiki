@@ -23,4 +23,4 @@ number.txt
 
 Мы можем написать декодер сами или же найти в интернете ([пример](http://tuppers-formula.tk/)).
 
-![Нарисованный флаг](https://github.com/HackerDom/qctf-school-2018/blob/wiki-resources/task-screenshots/old-friend/flag.png)
+![Нарисованный флаг](https://github.com/HackerDom/qctf-school-2018/blob/master/task-screenshots/old-friend/flag.png)
