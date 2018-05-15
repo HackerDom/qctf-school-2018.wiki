@@ -18,7 +18,22 @@
 
 На сайте мы видим кнопку, обёрнутую в скобки флага. Заглянув в HTML, мы не находим ничего интересного, кроме формы, которой кнопка и принадлежит.
 
-![HTML](https://github.com/HackerDom/qctf-school-2018/blob/master/task-screenshots/red-button/html.png)
+```html
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Red Button</title>
+    </head>
+    <body>
+        
+<form method="POST" action="">
+    QCTF{<input type="submit" style="width: 150px" value="press me"/>}
+</form>
+
+    </body>
+</html>
+```
 
 При нажатии на кнопку страница просто обновляется. Странное поведение, ведь HTML тег `<form>` предполагает, что на сервер отправляются какие-то данные. Стоит взглянуть на трафик!
 
