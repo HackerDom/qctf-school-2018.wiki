@@ -57,7 +57,7 @@ xlat
 
 В функции `final` следующий код:
 
-![final](/HackerDom/qctf-school-2018/blob/master/task-screenshots/dfa/automata.png)
+![final](/HackerDom/qctf-school-2018/blob/master/task-screenshots/dfa/final.png)
 
 Он проверяет, что текущее значение `state` должно быть равно 4. Это будет означать, что мы всё сделали верно.
 
