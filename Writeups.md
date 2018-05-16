@@ -7,8 +7,8 @@
 ### Misc
 * **200** [Исполнитель желаний](/HackerDom/qctf-school-2018/wiki/usbrip) (usbrip)
 * **200** [Странная посылка](/HackerDom/qctf-school-2018/wiki/old-friend) (old-friend)
-* **200** [Новый станок](/HackerDom/qctf-school-2018/wiki/g-codes) (g-codes)
-* **100** [Красивое место](/HackerDom/qctf-school-2018/wiki/qr-pano) (qr-pano)
+* **200** [Новый станок](/HackerDom/qctf-school-2018/wiki/Новый-станок) (g-codes)
+* **100** [Красивое место](/HackerDom/qctf-school-2018/wiki/Красивое-место) (qr-pano)
 
 ### PPC
 * **400** [Управление роботом](/HackerDom/qctf-school-2018/wiki/blind-robot) (blind-robot)
@@ -26,7 +26,7 @@
 * **200** [Генератор флагов](/HackerDom/qctf-school-2018/wiki/flagogenerator) (flagogenerator)
 
 ### Crypto
-* **500** [Заброшенный архив](/HackerDom/qctf-school-2018/wiki/zip-crypt) (zip-crypt)
+* **500** [Заброшенный архив](/HackerDom/qctf-school-2018/wiki/Заброшенный-архив) (zip-crypt)
 * **250** [Криптограмма](/HackerDom/qctf-school-2018/wiki/chef) (chef)
 
 ### Stegano
