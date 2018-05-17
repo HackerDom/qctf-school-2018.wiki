@@ -2,7 +2,7 @@
 
 ### Welcome
 * **50** [Неизвестный язык](/HackerDom/qctf-school-2018/wiki/elite-speaking) (elite-speaking)
-* **50** [Юникод](/HackerDom/qctf-school-2018/wiki/unicode) (unicode)
+* **50** [Юникод](/HackerDom/qctf-school-2018/wiki/Юникод) (unicode)
 
 ### Misc
 * **200** [Исполнитель желаний](/HackerDom/qctf-school-2018/wiki/usbrip) (usbrip)
@@ -18,7 +18,7 @@
 ### Web
 * **450** [Странная радиопередача](/HackerDom/qctf-school-2018/wiki/broadcast) (broadcast)
 * **300** [Странный тайник](/HackerDom/qctf-school-2018/wiki/stash) (stash)
-* **300** [Уцелевший терминал](/HackerDom/qctf-school-2018/wiki/terminal) (terminal)
+* **300** [Уцелевший терминал](/HackerDom/qctf-school-2018/wiki/Уцелевший-терминал) (terminal)
 * **250** [Красная кнопка](/HackerDom/qctf-school-2018/wiki/red-button) (red-button)
 
 ### Reverse
