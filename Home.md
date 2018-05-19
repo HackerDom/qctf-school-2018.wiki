@@ -5,7 +5,7 @@
 * **50** [Юникод](/HackerDom/qctf-school-2018/wiki/Юникод) (unicode)
 
 ### Misc
-* **200** [Исполнитель желаний](/HackerDom/qctf-school-2018/wiki/Исполнитель желаний) (usbrip)
+* **200** [Исполнитель желаний](/HackerDom/qctf-school-2018/wiki/Исполнитель-желаний) (usbrip)
 * **200** [Странная посылка](/HackerDom/qctf-school-2018/wiki/Странная-посылка) (old-friend)
 * **200** [Новый станок](/HackerDom/qctf-school-2018/wiki/Новый-станок) (g-codes)
 * **100** [Красивое место](/HackerDom/qctf-school-2018/wiki/Красивое-место) (qr-pano)
